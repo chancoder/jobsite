@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<preserve resultType="8" virtualPath="/JobSite.Website/global.asax" hash="795b6d80" filehash="21fd902b3936" flags="150000" assembly="JobSite.Website" type="ASP.global_asax">
+  <filedeps>
+    <filedep name="/JobSite.Website/global.asax" />
+  </filedeps>
+</preserve>

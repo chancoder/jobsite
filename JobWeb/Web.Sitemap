@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0" >
+  
+    <siteMapNode url="" title="Admin"  description="">
+        <siteMapNode url="~/Admin/Default.aspx" title="Admin"  description="Admin" />  
+	<siteMapNode url="~/Admin/Catalog.aspx" title="Catalog"  description="" />
+	<siteMapNode url="~/Admin/Continent.aspx" title="Continent"  description="" />
+	<siteMapNode url="~/Admin/Country.aspx" title="Country"  description="" />
+	<siteMapNode url="~/Admin/Employer.aspx" title="Employer"  description="" />
+	<siteMapNode url="~/Admin/Job.aspx" title="Job"  description="" />
+	<siteMapNode url="~/Admin/JobStats.aspx" title="Job Stats"  description="" />
+	<siteMapNode url="~/Admin/JobStatus.aspx" title="Job Status"  description="" />
+	<siteMapNode url="~/Admin/Role.aspx" title="Role"  description="" />
+	<siteMapNode url="~/Admin/User.aspx" title="User"  description="" />
+	<siteMapNode url="~/Admin/TbxEmpUser.aspx" title="Tbx Emp User"  description="" />
+	<siteMapNode url="~/Admin/TbxUserRole.aspx" title="Tbx User Role"  description="" />
+        </siteMapNode>              
+</siteMap>

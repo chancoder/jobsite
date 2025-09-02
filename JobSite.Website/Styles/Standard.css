@@ -1,0 +1,71 @@
+﻿body { font-family:Arial, Helvetica, sans-serif; font-size: 1em;}
+
+.contentHolder{width: 80%; margin: 10px 0 10% 10%;}
+
+.banner{ text-align: center; font-size: 2em; font-weight: bold; margin-top: 10%;}
+
+.center{ text-align: center;}
+
+.clear { clear: both;}
+
+.floatleft{ float: left;}
+
+.floatright{ float: right;}
+
+.watermark{ text-align: center; color: Gray;}
+
+.homepagecontrol {font-size: 1.5em;}
+
+.textbox {padding-top: 2px;}
+
+.container{width: 90%; margin: 0 0 10px 0;}
+
+.centerform{width: 80%; margin: 0 0 0 20%; }
+.centerform input {font-size: 1.25em;}
+
+.formElement{float: left; width: 100%; padding-bottom: 10px;}
+
+.formElement .literal{float: left; color:#5C5C5C; font-weight:bold; width: 120px; padding-left: 10px; font-size: 1.25em;}
+
+.formElement .spacerElement {float: left; margin-bottom: 10px;}
+.formElement .spacerElement input{float: left; font-size: 1.25em; }
+.formElement .spacerElement SPAN{float: left; font-size: 1.25em; }
+.formElement .spacerElement input.textbox{width: 160px;}
+.formElement .spacerElement select{float: left; font-size: 1.25em; width: 165px;}
+.formElement .spacerElement textarea{float: left; font-size: 1.25em;}
+
+.labeltext {color:#5C5C5C; font-weight:bold; font-size: 1.25em;}
+
+.yt-uix-button 
+{
+	margin-top: -3px; WIDTH: 100px;BORDER-BOTTOM: #ccc 1px solid; FILTER: progid:DXImageTransform.Microsoft.Gradient(startColorStr=#FFFFFF, endColorStr=#EFEFEF); BORDER-LEFT: #ccc 1px solid; PADDING-BOTTOM: 0px; PADDING-LEFT: 0.5em; PADDING-RIGHT: 0.5em; WHITE-SPACE: nowrap; BACKGROUND: #f6f6f6; HEIGHT: 1.80em; VERTICAL-ALIGN: middle; OVERFLOW: visible; BORDER-TOP: #ccc 1px solid; CURSOR: pointer; BORDER-RIGHT: #ccc 1px solid; PADDING-TOP: 0px; -moz-border-radius: 3px; -webkit-border-radius: 3px; border-radius: 3px;
+}
+
+/* Pagination Begin --------------------------------------- */
+
+.paging {  padding: 8px 10px 8px 0px; font-size: 1.5em;}
+.pagingbottom { padding: 8px 10px 8px 0px; font-size: 1.5em; background-color: #d4d4dc; background-position:top left; }
+
+.pagination{  float:right;  padding: 12px 10px 0px 0px; /*font-size:0.69em;*/ }
+.pagination ul { margin:0px; padding:0px; text-align:right; }
+.pagination ul li { display:inline; margin: 0px 2px 0px 0px; list-style-type:none; padding:0px; background-image:none; float:left  }
+.pagination ul li a {   margin:0px; padding:1px 4px 1px 4px;  }
+.pagination ul li a:link {background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:visited {background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:hover {  background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:active {  background-color:#5C5C5C; color:#FFFFFF; font-weight: bold; text-decoration: none; }
+.pagination li.nextBackText { padding-right: 2px; font-weight: bold; }
+.pagination li.nextBackdivider { color: #2E742C;  padding-right: 2px;  }
+.pagination li.noOfPages { padding-right: 2px; font-size:0.69em;  }
+.nextBackHolderMain { margin-bottom:5px; padding-top: 8px; min-height:25px; }
+.nextBackHolderMainLeft { float:left; margin-bottom:5px; padding-top: 8px; min-height:25px; }
+
+.pagingbottom .pagingtotalresult, .paging .pagingtotalresult	{padding-right: 2px; font-weight: bold; float: right;}
+.pagingbottom .pagingdivider,.paging .pagingdivider		{color: #2E742C;  padding-right: 2px; float: right;}
+.pagingbottom .paginglocation,.paging .paginglocation		{padding-right: 2px; margin-right: 2px; float: right;}
+.pagingbottom strong,.paging strong				{margin:0px 2px 0px 0px; padding:1px 4px 1px 4px;background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+.pagingbottom a, .pagingbottom a:visited,.paging a, .paging a:visited, .paging a:link{margin:0px 2px 0px 0px; padding:1px 4px 1px 4px;background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+.pagingbottom a:hover, .pagingbottom a:active,.paging a:hover, .paging a:active{background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+
+.pagingRecruiterHolder { background-color:#e4e5e9; padding:3px 3px 3px 0px; border:1px dotted #9c87bf; margin: 10px 0 10px 0;}
+/* Pagination End ----------------------------------------- */

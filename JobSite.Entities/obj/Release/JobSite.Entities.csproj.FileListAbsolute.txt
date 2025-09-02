@@ -1,0 +1,12 @@
+D:\Projects\JobSite\JobSite.Entities\bin\Release\JobSite.Entities.dll.config
+D:\Projects\JobSite\JobSite.Entities\bin\Release\JobSite.Entities.dll
+D:\Projects\JobSite\JobSite.Entities\bin\Release\JobSite.Entities.pdb
+D:\Projects\JobSite\JobSite.Entities\bin\Release\JobSite.Entities.xml
+D:\Projects\JobSite\JobSite.Entities\bin\Release\Microsoft.Practices.EnterpriseLibrary.Caching.Cryptography.dll
+D:\Projects\JobSite\JobSite.Entities\bin\Release\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+D:\Projects\JobSite\JobSite.Entities\bin\Release\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\Projects\JobSite\JobSite.Entities\bin\Release\Microsoft.Practices.ObjectBuilder2.dll
+D:\Projects\JobSite\JobSite.Entities\bin\Release\Microsoft.Practices.EnterpriseLibrary.Security.Cryptography.dll
+D:\Projects\JobSite\JobSite.Entities\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\JobSite\JobSite.Entities\obj\Release\JobSite.Entities.dll
+D:\Projects\JobSite\JobSite.Entities\obj\Release\JobSite.Entities.pdb

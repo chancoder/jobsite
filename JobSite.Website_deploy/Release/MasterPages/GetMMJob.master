@@ -1,0 +1,111 @@
+<%@ Master Language="C#" %>
+<%@ Register Src="~/Controls/MasterPage/LoginBar.ascx" TagName="Login" TagPrefix="uc" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<script runat="server">
+
+</script>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Myanmar Jobs - Easy job search and Easy job recruitment Ads</title>    
+    <link href="~/styles/getmmjob.css.ashx" rel="stylesheet" type="text/css" />    
+    <meta name="keywords" content="myanmar job,job myanmar,burma job,burmese job,job burma,job burmese,myanmar teaching Jobs,burmese teacher Jobs,yangon job,rangoon job,mandalay job,bagan job,myanmar accountant job,myanmar ngo job,myanmar UN job,myanmar driver,myanmar engineer" />
+<meta name="description" content="Myanmar Job: getmmjob.com(Get Myanmar Job) is the leading jobsite for Myanmar jobs and jobs for Myanmar, search or browse jobs in Myanmar or abroad." />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>    
+</head>
+<body id="Body">
+    <form id="form1" runat="server">    
+    <uc:Login runat="server" ID="Login1" /><div class="clear"></div>
+    <div id="s_wrap_main" style="margin-top: 34px;">
+        <div id="s_wrap_sub">
+            <div class="template_style">
+                <div class="logo_top">
+                    <div class="logo_top_left">
+                        <div class="logo_top_right">
+                            <div class="logo_top_bg">                            
+                            </div>
+                        </div>
+                    </div>
+                    <div class="logo_left">
+                        <div class="logo_right">
+                            <div class="logo_pad">
+                                <div class="s_logo">
+                                    <a id="dnn_dnnLOGO_hypLogo" title="Myanmar Jobs, Myanmar Students, Education and Human Resources" href="/"><img src="/Images/getmmjob.gif.ashx" alt="Myanmar Jobs, Myanmar Students, Education and Human Resources" style="border-width:0px;" width="300px" height="82px" /></a>
+                                </div>
+                                <div style="float: right;margin-right: 10px;">
+                                    <a style="margin: 20px 50px 0px 0px" title="Portal Myanmar Jobs, Prepare Myanmar Jobs, Know-how Myanmar Jobs" href="http://portal.getmmjob.com">Myanmar Job Portal</a>
+                                </div>                                
+                                <div class="clear_float">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+                <% /*
+                <img src="/Images/getmmjob/right_banner.jpg" style="border: none;" alt="Portal Myanmar Jobs, Prepare Myanmar Jobs, Know-how Myanmar Jobs" />
+                <div class="menu_left">
+                <div class="menu_right">
+                    <div class="menu_bg">
+                        <div class="menu_style">
+                            <span>
+                                <span class="mainMenu" tabIndex="0">
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com">Home</a>
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com/Prepare.aspx">Prepare</a>
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com/ITjobs.aspx">IT Jobs</a>
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com/Visa.aspx">Visa</a>
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com/Interview.aspx">Interview</a>
+                                    <a style="CURSOR: pointer;" class="sel root first" href="http://www.getmmjob.com">Jobs</a>
+                                    <a style="CURSOR: pointer;" class="root first" href="http://portal.getmmjob.com/Community.aspx">Community</a>
+                                </span>
+                            </span>
+                        </div>
+                        <div class="clear_float"></div>
+                    </div>
+                </div>
+                </div>    
+                */ %>                          
+                <div class="center_bg">
+                    <div class="left_bg">
+                        <div class="right_bg">
+                            <div class="content_pad">
+                                <div class="content_width">
+                                    <asp:ContentPlaceHolder id="MainContentHolder" runat="server"></asp:ContentPlaceHolder>                               
+                                    <br /><div class="clear"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bot_left">
+                    <div class="bot_right">
+                        <div class="bot_bg">
+                        </div>
+                    </div>
+                </div>
+                <div class="bot_pad">
+                    <div id="terms_style" class="footer">                        
+                        <a class="footer" rel="nofollow" href="http://portal.getmmjob.com/privacy.aspx">Privacy Statement</a>&nbsp;|&nbsp;<a class="footer" rel="nofollow" href="http://portal.getmmjob.com/terms.aspx">Terms Of Use</a>
+                    </div>
+                    <div id="copy_style" class="footer">
+                        <span class="footer">Copyright <%= DateTime.Now.Year %> by Get Myanmar Job (GETMMJOB.com)</span>
+                    </div>
+                    <div class="clear_float">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>    
+    </form>
+    <script type="text/javascript" defer="defer">
+        var _gaq = _gaq || [];_gaq.push(['_setAccount', 'UA-21178039-1']);_gaq.push(['_trackPageview']);
+        (function() {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();    
+    </script>
+</body>
+</html>

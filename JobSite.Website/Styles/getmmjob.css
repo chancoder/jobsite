@@ -1,0 +1,357 @@
+#Body {background:#FFF url(/images/body_bg.png) repeat-x top left; height:100%; margin:0; padding:0; }
+/*-------- Default Style --------*/
+body,th,td,table,h1,h2,h3,h4,h5,h6,.Normal,.NormalDisabled,.Head,.SubHead,.SubSubHead, a:link, a:visited, a:hover, input, .CommandButton{color:#2E3D47; font-family:Verdana, Arial, Helvetica, sans-serif;}
+body,th,td,table,.Normal,.NormalDisabled,.Head,.SubHead,.SubSubHead, a:link, a:visited, a:hover{font-size: 1em;}
+h1, h2, h3, h4, h5, h6, h2 input{color:#375162;font-weight:bold;margin:1ex 0;}
+h1{font-size: 1.5em;margin: 10px 0;}
+h2, h2 input{font-size: 1.25em;}
+h3{font-size: 1.1em;}
+h4{font-size: 1em;}
+h5{font-size: 0.9em;}
+h6{font-size: 0.8em;}
+a,a:link,a:visited,a:active{text-decoration: underline; font-weight:normal; }
+a:hover{text-decoration:underline;}
+.Head, .SubHead, .SubSubHead, .Normal, .NormalDisabled, .NormalDisabled, .NormalBold, .NormalRed, .NormalTextBox
+{font-family:Verdana, Arial, Helvetica, sans-serif;}
+.Head{color:#2E3D47;font-weight:bold;}
+.SubHead {color:#4C6171;}
+.SubSubHead{color:#6E8AA0;}
+.NormalRed {color:#F00;}
+/*Datagrids */
+.DataGrid_Container {margin-top:15px;}
+.DataGrid_Header{font-weight:bold;}
+.DataGrid_Header td, .NormalBold td{font-weight:bold;}
+/*DataLists */
+.AspNet-DataList ul{list-style-type: none; margin: 0px; padding: 0px;}
+.AspNet-DataList ul li{list-style-type: none; margin: 0px; padding: 0px 0px 0px 5px;}
+.AspNet-DataList-Column {float: left; padding-left: 5px;}
+/*-------- design style --------*/
+#s_wrap_main{display:table;width:970px; margin:0 auto;}
+#s_wrap_sub{display:table-row}
+.template_style{display:table-cell}
+.top_space{height:34px;}
+.lang_pad{padding:7px 0 0 25px;float:left;}
+.logo_top_left{padding:0; margin:0; background:url(/images/logo_top_left.png) no-repeat top left; height:23px;}
+.logo_top_right{padding:0; margin:0; background:url(/images/logo_top_right.png) no-repeat top right;}
+.logo_top_bg{padding:0; margin:0 39px 0 27px; background:#FFF url(/images/logo_top_bg.png) repeat-x top;height:23px;}
+.logo_left{padding:0; background:url(/images/logo_left.png) repeat-y top left;}
+.logo_right{padding:0; background:url(/images/logo_right.png) repeat-y top right;}
+.logo_pad{background:#FFF; margin: 0 19px 0 7px; padding:0 0 10px 10px;height:100%;}
+.s_logo{float:left;}
+.s_banner{background:#aaa;width:50%;float:right;}
+
+.menu_bg{padding:0 0 0 6px;  margin: 0 21px 0 9px; background:url(/images/menu_bg.png) top left;}
+.menu_left{padding:0; margin:0; background:url(/images/menu_left.png) repeat-y  top left;}
+.menu_right{margin:0; background:url(/images/menu_right.png) repeat-y top right; }
+
+.search_style{float:right; height:40px;}
+.search_bg{padding:8px 2px 0 0;}
+
+.bread_bg{padding:0; margin: 0 19px 0 7px; background:url(/images/bread_bg.png) repeat-x top left; height:34px;}
+.bread_left{padding:0; margin:0; background:url(/images/bread_left.png) no-repeat top left; height:34px;}
+.bread_right{padding:0;  background:url(/images/bread_right.png) no-repeat top right; height:34px;}
+
+#login_style{ float:right; line-height:34px; padding-right:18px;}
+#bread_style{ float:left; line-height:34px; padding-left:18px;color:#000000;}
+
+.center_bg{padding:0; margin:0;clear:both;}
+.left_bg{padding:0; margin:0; background:url(/images/left_bg.png) repeat-y top left;}
+.right_bg{padding:0; margin:0; background:url(/images/right_bg.png) repeat-y top right;}
+.content_pad{padding:10px 22px 0 22px; margin: 0 19px 0 7px; background:#FFF url(/images/center_bg.png) repeat-x bottom left;}
+.lm_content_pad{padding:0px 22px 0 0px; margin: 0 19px 0 7px; background:#FFF url(/images/center_bg.png) repeat-x bottom left;}
+.content_width{padding-top:15px; min-height:350px;}
+.lm_content_width{padding-top:0px; min-height:350px;}
+
+.bot_left{padding:0; margin:0; background:url(/images/bot_left.png) no-repeat top left;}
+.bot_right{padding:0; margin:0; background:url(/images/bot_right.png) no-repeat top right; padding:0 39px 0 27px;}
+.bot_bg{padding:0; margin:0; background:url(/images/bot_bg.png) repeat-x top left; height:41px;}
+
+.bot_pad{margin-bottom:20px;padding:0 30px 0 20px;}
+#terms_style{float:left;}
+#copy_style{float:right;}
+
+.clear_float{clear:both; line-height:0; font-size:0; height:0;}
+
+/* ------- FileManager -------*/
+div.FileManager{height:auto;border:none;}
+table.FileManager{width:99%}
+
+
+a.CommandButton:link, a.CommandButton:visited{color:#CB2027; font-weight:bold; text-decoration:none;}
+a.CommandButton:hover{color:#3E81B5; text-decoration:underline;}
+
+/*--------- pane style ----------*/
+.BannerPane {display:inline-block;float:right;padding-right:17px;width:auto;}
+.ContentPane, .TopPane, .BottomPane{ padding:0; margin:0;}
+.LeftPane{ padding:0 20px 0 0; width:20%; margin:0;}
+.RightPane{ padding:0 0 0 20px; width:20%; margin:0;}
+/*------------ Breadcrumb Style --------------*/
+.Breadcrumb,a.Breadcrumb:link,a.Breadcrumb:active,a.Breadcrumb:visited{color:#3E81B5;}
+a.Breadcrumb:hover{color:#C00;}
+/*-------------- Link Style --------------*/
+.linkscontainer{padding-top:20px;text-align:center;}
+.links,a.links:link,a.links:active,a.links:visited{ font-weight:bold; color:#3E81B5; text-transform:uppercase;}
+a.links:hover{color:#C00;}
+/*-------------- User Style --------------*/
+.user,a.user:link,a.user:active,a.user:visited { color: #3E81B5;}
+a.user:hover{color:#C00;}
+/*-------------- Footer Style --------------*/
+.footer,a.footer:link,a.footer:active,a.footer:visited { color: #3E81B5; font-size: 0.75em;}
+a.footer:hover{color:#C00;}
+/* Minimal Entropy Example Styles */
+.linkscontainer_left{padding:0; background:url(/images/left_bg.png) repeat-y bottom left;}
+.linkscontainer_right{padding:0; background:url(/images/right_bg.png) repeat-y bottom right;}
+.linkscontainer_pad{background:url(/images/center_bg.png) repeat-x bottom left; margin: 0 19px 0 7px; padding:0 0 10px 10px;height:100%;}
+
+.tag_bg{padding:0; margin: 0 19px 0 7px; background:url(/images/bread_bg.png) repeat top left; min-height:68px;}
+.tag_left{padding:0; margin:0; background:url(/images/bread_left.png) repeat-y top left; min-height:68px;}
+.tag_right{padding:0;  background:url(/images/bread_right.png) repeat-y top right; min-height:68px;}
+
+#tag_style{display:table; margin:0 auto; padding:0; white-space:nowrap;}
+#tag_style ul.categories, #tag_style ul.tags{min-height:34px;max-height:34px;height:34px;}
+
+.yt-uix-button 
+{
+	margin-top: -3px; WIDTH: 100px;BORDER-BOTTOM: #ccc 1px solid; FILTER: progid:DXImageTransform.Microsoft.Gradient(startColorStr=#FFFFFF, endColorStr=#EFEFEF); BORDER-LEFT: #ccc 1px solid; PADDING-BOTTOM: 0px; PADDING-LEFT: 0.5em; PADDING-RIGHT: 0.5em; WHITE-SPACE: nowrap; BACKGROUND: #f6f6f6; HEIGHT: 1.80em; VERTICAL-ALIGN: middle; OVERFLOW: visible; BORDER-TOP: #ccc 1px solid; CURSOR: pointer; BORDER-RIGHT: #ccc 1px solid; PADDING-TOP: 0px; -moz-border-radius: 3px; -webkit-border-radius: 3px; border-radius: 3px;
+}
+
+.center{ text-align: center;}
+
+.clear { clear: both;}
+
+.floatleft{ float: left;}
+
+.floatright{ float: right;}
+
+.watermark{ text-align: center; color: Gray;}
+
+.homepagecontrol {font-size: 1.5em;}
+.standoutcolor{color: #2E742C;}
+
+.centerform{width: 80%; margin: 0 0 0 20%; }
+.centerform input {font-size: 1.25em;}
+
+.formElement{float: left; width: 100%; padding-bottom: 10px;}
+
+.formElement .literal{float: left; color:#5C5C5C; font-weight:bold; width: 160px; padding-left: 10px; font-size: 1.25em;}
+
+.spacerElement {float: left; margin-bottom: 10px; width: 170px;}
+.spacerElement input{float: left; font-size: 1.25em; }
+.spacerElement SPAN{float: left; font-size: 1.25em; }
+.spacerElement input.textbox{width: 160px;}
+.spacerElement select{float: left; font-size: 1.25em; width: 165px;}
+.spacerElement textarea{float: left; font-size: 1.25em;}
+
+.labeltext {color:#5C5C5C; font-weight:bold; font-size: 1.25em;}
+
+/* Pagination Begin --------------------------------------- */
+
+.paging {  padding: 8px 10px 8px 0px; font-size: 1.5em;}
+.pagingbottom { padding: 8px 10px 8px 0px; font-size: 1.5em; background-color: #d4d4dc; background-position:top left; }
+
+.pagination{  float:right;  padding: 12px 10px 0px 0px; /*font-size:0.69em;*/ }
+.pagination ul { margin:0px; padding:0px; text-align:right; }
+.pagination ul li { display:inline; margin: 0px 2px 0px 0px; list-style-type:none; padding:0px; background-image:none; float:left  }
+.pagination ul li a {   margin:0px; padding:1px 4px 1px 4px;  }
+.pagination ul li a:link {background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:visited {background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:hover {  background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none; }
+.pagination ul li a:active {  background-color:#5C5C5C; color:#FFFFFF; font-weight: bold; text-decoration: none; }
+.pagination li.nextBackText { padding-right: 2px; font-weight: bold; }
+.pagination li.nextBackdivider { color: #2E742C;  padding-right: 2px;  }
+.pagination li.noOfPages { padding-right: 2px; font-size:0.69em;  }
+.nextBackHolderMain { margin-bottom:5px; padding-top: 8px; min-height:25px; }
+.nextBackHolderMainLeft { float:left; margin-bottom:5px; padding-top: 8px; min-height:25px; }
+
+.pagingbottom .pagingtotalresult, .paging .pagingtotalresult	{padding-right: 2px; font-weight: bold; float: right;}
+.pagingbottom .pagingdivider,.paging .pagingdivider		{color: #2E742C;  padding-right: 2px; float: right;}
+.pagingbottom .paginglocation,.paging .paginglocation		{padding-right: 2px; margin-right: 2px; float: right;}
+.pagingbottom strong,.paging strong				{margin:0px 2px 0px 0px; padding:1px 4px 1px 4px;background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+.pagingbottom a, .pagingbottom a:visited,.paging a, .paging a:visited, .paging a:link{margin:0px 2px 0px 0px; padding:1px 4px 1px 4px;background-color: #2E742C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+.pagingbottom a:hover, .pagingbottom a:active,.paging a:hover, .paging a:active{background-color:#5C5C5C; color:#FFFFFF; font-weight: normal; text-decoration: none;}
+
+.pagingRecruiterHolder { background-color:#e4e5e9; padding:3px 3px 3px 0px; border:1px dotted #9c87bf; margin: 10px 0 10px 0;}
+/* Pagination End ----------------------------------------- */
+
+.myanmar {font-family: Zawgyi-One, WinKalaw, Myanmar3;}
+.myanmar a, .myanmar a:link, .myanmar a:visited, .myanmar a:hover, .myanmar a:active{font-family: Zawgyi-One, WinKalaw, Myanmar3;}
+
+/* Login area at top of page */
+.top-login-strip-container {
+	width: 100%;
+	background-image:url(/Images/getmmjob/login_strip.gif);
+	background-repeat: repeat-x;
+	background-color:#d1d6d7;
+}
+.top-login-strip-outer {
+	width: 950px;
+	margin: 0 auto;
+}
+.top-login-strip-lhs {
+	float: left;
+	line-height: 2.3em;
+	font-size: 0.75em;
+	color: #27164c;
+}
+.top-login-strip-rhs {
+	float: right;
+	line-height: 2.3em;
+	font-size: 0.75em;
+}
+.top-login-description {
+	float: left;
+	margin-left: 1px;
+	padding: 0 5px 0 5px;
+	line-height: 2.3em;
+	color: #27164c;
+}
+.top-login-description a {
+	color: #27164c;
+	text-decoration:underline;
+}
+.top-login-icon {
+	float: left;
+	padding: 5px 0 0 5px;
+}
+.top-login-field {
+	float: left;
+	margin-left: 5px;
+	margin-right: 5px;
+	line-height: 2.3em;
+}
+.top-login-field INPUT, .top-login-text-field {
+	min-height: 16px;
+	margin-top: 2px;
+	float: left;
+}
+
+.width290 {width: 290px;}
+
+.homebrowse {font-size: 0.70em;}
+
+.standardgrid, .grid {border: solid 1px #d6e7f7;}
+.grid{background-color: #ffffff;padding: 0px;margin-bottom: 20px;width: 100%;}
+.grid th{background-color: #d6e7f7;color: #3b255f;vertical-align: top;border: solid 1px white; padding: 4px; font-size: 0.8em;font-weight: normal;}
+.grid th a{text-decoration: underline; color: #3b255f;font-weight: bold;}
+.grid td{background-color: #f2f3f8;color: #7e79a1;vertical-align: top;border: solid 1px white; padding: 4px; font-size: 0.9em;}
+.grid a, .grid a:visited{color: #7e79a1;}
+
+
+.grid .highlight td{background-color: #bbb8d3;color: #ffffff;}
+.rowhighlight td{background-color: #facc86;cursor: hand;color: #853204;}
+.rowhighlight td.commandcolumn{background-color: #f2f3f8;}
+
+.mandatory{color: Red;}
+
+
+/*--------- dnn menu style ----------*/
+/* main menu td */
+.mainMenu 
+{
+	cursor:pointer;
+	font-size: 11px; 
+	background-color:transparent;
+	width:970px;
+}
+
+/* Main Menu Normal */
+.mainMenu a.root, .mainMenu a:link, .mainMenu a:visited
+{	
+	display: block;
+	color: #375162;
+	font-size: 13px; 
+	font-weight:bold; 	
+	text-align:center; 
+	padding:12px 12px 12px 12px;
+	text-transform:uppercase; 
+	margin-right:1px;
+	white-space:nowrap;
+	margin-right:1px;	
+	float:left;
+	text-decoration: none;
+}
+
+
+/* Main menu hover */
+.mainMenu a:hover{ 
+	color:#fff;
+	background:url(../images/menu_hover.png) repeat-x top left;
+}
+
+/* Main menu selected */
+.mainMenu a.sel, .mainMenu .bc {
+	color:#FFF;
+	background:url(../images/menu_active.png) repeat-x top left;
+}
+.mainMenu table{
+	border:1px solid #C0D6E5;
+	z-index: 5000;
+	}
+
+/* SUB Menu Normal */
+.mi{
+	background-color:#F8FAFF;
+	z-index: 1000;
+	font-size: 11px; 
+	font-weight:bold;
+	text-align:left;
+	color:#375162;
+	line-height:2em;
+	text-transform:none; 
+}
+.mi td{
+padding: 0 2px;
+text-transform:none;
+}
+
+/* SUB Menu hover & selected */
+.mainMenu .hov { 
+background: #CE0D0D url(../images/submenu_hover.png) repeat-x top left;
+}
+
+.hov td{
+color:#fff;
+}
+
+.mainMenu .sel, .mainMenu .bc{
+background: #CE0D0D url(../images/submenu_active.png) repeat-x top left;
+}
+
+.mainMenu .sel td, .mainMenu .bc td{
+	color:#fff;
+}
+
+.main_dnnmenu_break{
+	height: 2px;
+	background-color: #D5E0FF;
+}
+
+
+
+/* Module Action Menus */
+.ModuleTitle_SubMenu
+{
+	border:1px solid #C0D6E5;
+}
+
+.ModuleTitle_SubMenu td{
+	background-color:#F8FAFF;
+	white-space: nowrap;
+} 
+
+.ModuleTitle_MenuIcon {
+	background-color:#F8FAFF; 
+	border:none;
+	padding: 0px 2px;
+}
+
+.ModuleTitle_MenuItemSel td, .ModuleTitle_MenuItemSel .ModuleTitle_MenuIcon{
+	background: #CE0D0D url(../images/submenu_hover.png) repeat-x top left;
+	color: #fff;
+}
+
+.ModuleTitle_MenuBreak td, .ModuleTitle_MenuBreak .ModuleTitle_MenuIcon
+{
+	height: 2px;
+	background-color: #D5E0FF;
+}

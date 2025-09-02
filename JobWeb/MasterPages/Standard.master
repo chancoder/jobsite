@@ -1,0 +1,27 @@
+<%@ Master Language="VB" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<script runat="server">
+
+</script>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <link href="~/styles/standard.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    <meta name="keywords" content="job, jobs, vacancy, vacancies, vacancy sites, vacancies sites, jobs sites, job sites, job vacancies, find a job, misc job, miscellaneous jobs, search jobs, job search engines, internet jobs, it jobs, computer jobs, retail jobs, healthcare jobs, sales jobs, finance jobs, engineering jobs, legal jobs, human resources jobs, HR jobs, admin jobs, customer support jobs, customer care jobs, career advice, careers, technology jobs, managerial jobs, diversity, equal opportunity, career search, job descriptions, temp jobs, part-time jobs, contrctor jobs" />
+    <meta name="description" content="Find a job as easily as typing what you are looking for. Add a job as easily as typing who or what you are looking for." />        
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="contentHolder">
+        <asp:ContentPlaceHolder id="MainContentHolder" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+    </form>
+</body>
+</html>

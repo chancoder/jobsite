@@ -1,0 +1,16 @@
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Data.dll.config
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Data.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Data.pdb
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Data.xml
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Entities.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.ObjectBuilder2.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Security.Cryptography.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.Cryptography.dll
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Entities.pdb
+D:\Projects\JobSite\JobSite.Data\bin\Debug\JobSite.Entities.xml
+D:\Projects\JobSite\JobSite.Data\obj\Debug\ResolveAssemblyReference.cache
+D:\Projects\JobSite\JobSite.Data\obj\Debug\JobSite.Data.dll
+D:\Projects\JobSite\JobSite.Data\obj\Debug\JobSite.Data.pdb

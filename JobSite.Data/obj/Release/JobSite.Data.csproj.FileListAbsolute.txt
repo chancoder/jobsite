@@ -1,0 +1,16 @@
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Data.dll.config
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Data.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Data.pdb
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Data.xml
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Entities.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.EnterpriseLibrary.Data.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.ObjectBuilder2.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.EnterpriseLibrary.Security.Cryptography.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\Microsoft.Practices.EnterpriseLibrary.Caching.Cryptography.dll
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Entities.pdb
+D:\Projects\JobSite\JobSite.Data\bin\Release\JobSite.Entities.xml
+D:\Projects\JobSite\JobSite.Data\obj\Release\ResolveAssemblyReference.cache
+D:\Projects\JobSite\JobSite.Data\obj\Release\JobSite.Data.dll
+D:\Projects\JobSite\JobSite.Data\obj\Release\JobSite.Data.pdb

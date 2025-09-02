@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TEMPLATE>
+  <SUBJECT>Welcome to [SITENAME]</SUBJECT>
+  <FROM NAME="Get MM Job" BADMAIL="tr" />
+  <TEXTBODY FILE="Welcome.txt" />    
+</TEMPLATE>

@@ -1,0 +1,118 @@
+﻿<%@ Page Language="C#" Theme="Default" MasterPageFile="~/MasterPages/admin.master" AutoEventWireup="true"  CodeFile="EmployerEdit.aspx.cs" Inherits="EmployerEdit" Title="Employer Edit" %>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">Employer - Add/Edit</asp:Content>
+<asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
+		<data:MultiFormView ID="FormView1" DataKeyNames="EmpNo" runat="server" DataSourceID="EmployerDataSource">
+		
+			<EditItemTemplatePaths>
+				<data:TemplatePath Path="~/Admin/UserControls/EmployerFields.ascx" />
+			</EditItemTemplatePaths>
+		
+			<InsertItemTemplatePaths>
+				<data:TemplatePath Path="~/Admin/UserControls/EmployerFields.ascx" />
+			</InsertItemTemplatePaths>
+		
+			<EmptyDataTemplate>
+				<b>Employer not found!</b>
+			</EmptyDataTemplate>
+			
+			<FooterTemplate>
+				<asp:Button ID="InsertButton" runat="server" CausesValidation="True" CommandName="Insert" Text="Insert" />
+				<asp:Button ID="UpdateButton" runat="server" CausesValidation="True" CommandName="Update" Text="Update" />
+				<asp:Button ID="CancelButton" runat="server" CausesValidation="False" CommandName="Cancel" Text="Cancel" />
+			</FooterTemplate>
+
+		</data:MultiFormView>
+		
+		<data:EmployerDataSource ID="EmployerDataSource" runat="server"
+			SelectMethod="GetByEmpNo"
+		>
+			<Parameters>
+				<asp:QueryStringParameter Name="EmpNo" QueryStringField="EmpNo" Type="String" />
+
+			</Parameters>
+		</data:EmployerDataSource>
+		
+		<br />
+
+		<asp:Panel ID="JobPanel2" runat="server" CssClass="collapsePanelHeader"> 
+			<div style="padding:5px; cursor: pointer; vertical-align: middle;">
+				<div style="float: left; vertical-align: middle;"><asp:Image ID="JobImage" runat="server" ImageUrl="~/images/expand_blue.jpg"/></div>
+				<div style="float: left; padding-left: 5px;">Job Details</div>
+				<div style="float: left; margin-left: 20px;"><asp:Label ID="JobLabel" runat="server" /></div>
+			</div>
+		</asp:Panel>	
+		<asp:Panel ID="JobPanel1" runat="server" CssClass="collapsePanel" Height="0">
+		<data:EntityGridView ID="GridViewJob1" runat="server"
+			AutoGenerateColumns="False"	
+			OnSelectedIndexChanged="GridViewJob1_SelectedIndexChanged"			 			 
+			DataSourceID="JobDataSource1"
+			DataKeyNames="JobNo"
+			AllowMultiColumnSorting="false"
+			DefaultSortColumnName="" 
+			DefaultSortDirection="Ascending"	
+			ExcelExportFileName="Export_Job.xls"  		
+			Visible='<%# (FormView1.DefaultMode == FormViewMode.Insert) ? false : true %>'	
+			>
+			<Columns>
+				<asp:CommandField ShowSelectButton="True" />
+				<data:HyperLinkField HeaderText="Emp No" DataNavigateUrlFormatString="EmployerEdit.aspx?EmpNo={0}" DataNavigateUrlFields="EmpNo" DataContainer="EmpNoSource" DataTextField="EmpName" />
+				<asp:BoundField DataField="JobEmpName" HeaderText="Job Emp Name" SortExpression="[JobEmpName]" />				
+				<asp:BoundField DataField="JobTown" HeaderText="Job Town" SortExpression="[JobTown]" />				
+				<asp:BoundField DataField="JobPostCode" HeaderText="Job Post Code" SortExpression="[JobPostCode]" />				
+				<asp:BoundField DataField="JobCountry" HeaderText="Job Country" SortExpression="[JobCountry]" />				
+				<asp:BoundField DataField="JobLat" HeaderText="Job Lat" SortExpression="[JobLat]" />				
+				<asp:BoundField DataField="JobLng" HeaderText="Job Lng" SortExpression="[JobLng]" />				
+				<asp:BoundField DataField="JobTitle" HeaderText="Job Title" SortExpression="[JobTitle]" />				
+				<asp:BoundField DataField="JobSummary" HeaderText="Job Summary" SortExpression="[JobSummary]" />				
+				<asp:BoundField DataField="JobDetails" HeaderText="Job Details" SortExpression="[JobDetails]" />				
+				<asp:BoundField DataField="JobStartDate" HeaderText="Job Start Date" SortExpression="[JobStartDate]" />				
+				<asp:BoundField DataField="JobCloseDate" HeaderText="Job Close Date" SortExpression="[JobCloseDate]" />				
+				<asp:BoundField DataField="JobSalary" HeaderText="Job Salary" SortExpression="[JobSalary]" />				
+				<data:HyperLinkField HeaderText="Job Status" DataNavigateUrlFormatString="JobStatusEdit.aspx?JobStatusId={0}" DataNavigateUrlFields="JobStatusId" DataContainer="JobStatusSource" DataTextField="JobStatus" />
+				<asp:BoundField DataField="JobRank" HeaderText="Job Rank" SortExpression="[JobRank]" />				
+				<asp:BoundField DataField="CreatedBy" HeaderText="Created By" SortExpression="[CreatedBy]" />				
+				<asp:BoundField DataField="CreatedDate" HeaderText="Created Date" SortExpression="[CreatedDate]" />				
+				<asp:BoundField DataField="ChangedBy" HeaderText="Changed By" SortExpression="[ChangedBy]" />				
+				<asp:BoundField DataField="ChangedDate" HeaderText="Changed Date" SortExpression="[ChangedDate]" />				
+			</Columns>
+			<EmptyDataTemplate>
+				<b>No Job Found! </b>
+				<asp:HyperLink runat="server" ID="hypJob" NavigateUrl="~/admin/JobEdit.aspx">Add New</asp:HyperLink>
+			</EmptyDataTemplate>
+		</data:EntityGridView>					
+		
+		<data:JobDataSource ID="JobDataSource1" runat="server" SelectMethod="Find"
+			EnableDeepLoad="True"
+			>
+			<DeepLoadProperties Method="IncludeChildren" Recursive="False">
+	            <Types>
+					<data:JobProperty Name="Employer"/> 
+					<data:JobProperty Name="JobStatus"/> 
+					<%--<data:JobProperty Name="JobStats" />--%>
+					<%--<data:JobProperty Name="CatalogCollection" />--%>
+				</Types>
+			</DeepLoadProperties>
+			
+		    <Parameters>
+				<data:SqlParameter Name="Parameters">
+					<Filters>
+						<data:JobFilter  Column="EmpNo" QueryStringField="EmpNo" /> 
+					</Filters>
+				</data:SqlParameter>
+				<data:CustomParameter Name="OrderByClause" Value="" ConvertEmptyStringToNull="false" /> 
+		    </Parameters>
+		</data:JobDataSource>		
+		
+		<br />
+		</asp:Panel>
+		
+<ajaxToolkit:CollapsiblePanelExtender ID="cpeJob" runat="Server" TargetControlID="JobPanel1"
+            ExpandControlID="JobPanel2" CollapseControlID="JobPanel2" Collapsed="True"
+            TextLabelID="JobLabel" ExpandedText="(Hide Details...)" CollapsedText="(Show Details...)"
+            ImageControlID="JobImage" ExpandedImage="~/images/collapse_blue.jpg" CollapsedImage="~/images/expand_blue.jpg"
+            SuppressPostBack="true"/>
+
+
+</asp:Content>
+

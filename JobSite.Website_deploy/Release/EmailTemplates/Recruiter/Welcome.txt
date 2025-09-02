@@ -1,0 +1,22 @@
+﻿Dear [EMAIL],
+
+Thank you for registering with [SITENAME]. As a member of [SITENAME] you can now advertise your jobs 24 / 7 without hassel and easily as in three simple steps. Fill in your Job Advertisement, Preview it and Pay for it.
+
+Your username is: [EMAIL]
+Your password is: [PASSWORD]
+
+You may change your password to something more memorable by logging into [URLDOMAIN], clicking on the 'Change Password' link. 
+
+The [SITENAME] Service enables you to advertise their vacancies. As soon as you post your vacancy onto [URLDOMAIN] it will automatically appear on our website after payment. This time-saving feature means you only have to input vacancy details once and ensures a steady stream of traffic to view your job on our site. 
+
+As an administrator you have access to:
+
+Add your institution’s job vacancy advertisements online 
+
+To do this you’ll need to login to [URLDOMAIN] using your username and password. Once logged in, you will be in '[SITENAME]'s Recruiter Area'. 
+
+Should you have any queries regarding the service or any of the above, please email [SUPPORTEMAILADDRESS]
+
+Best Regards,
+
+The [SITENAME] Team

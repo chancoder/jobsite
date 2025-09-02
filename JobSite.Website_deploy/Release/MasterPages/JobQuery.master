@@ -1,0 +1,52 @@
+<%@ Master Language="C#" %>
+<%@ Register Src="~/Controls/MasterPage/LoginBar.ascx" TagName="Login" TagPrefix="uc" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<script runat="server">
+    
+    protected void Page_Init(object sender, EventArgs e)
+    {
+        if (!(Request.Url.LocalPath.Contains("Default.aspx") || Request.Url.LocalPath.Contains("default.aspx") || Request.Url.LocalPath == ""))
+        {
+            bodycontrol.Attributes.Add("style", "background-image: none; background-color: #000000;");
+            MainWrapper.Attributes.Remove("style");
+        }
+    }
+</script>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Job Query - Easy job search and Easy job recruitment Ads</title>
+    <link href="~/styles/jobquery.css.ashx" rel="stylesheet" type="text/css" />
+    <meta name="keywords" content="uk job, british job, english job, welsh job, welch job, scottish job, scots job,irish job,job query, misc job, low paid job, recruitment, trader, worker, driver" />
+	<meta name="description" content="jobquery, Job Query is the jobsite with easy to search your desire job easily, efficiently and more..." />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body id="bodycontrol" runat="server">
+    <form id="form1" runat="server">        
+        <div class="maincontent">
+            <div title="JobQueryBanner" style="margin: 0px; height: 112px;">            
+                <a title="UK Job Query, British Job Query, Human Resources" href="/"><img src="/images/jobquery/banner.jpg.ashx" alt="UK Job Query, British Job Query" style="border: none;" width="549" height="110" /></a>
+            </div>
+            <div class="clear"></div>
+            <uc:Login runat="server" ID="Login1" />
+            <div class="clear"></div>
+            <div class="nof-positioning">
+                <asp:Panel runat="server" ID="MainWrapper" CssClass="nof-lyr" style="padding-bottom: 33px;"><br style="line-height: 0px" />                                                                
+                    <asp:ContentPlaceHolder id="MainContentHolder" runat="server"></asp:ContentPlaceHolder>                                   
+                </asp:Panel>
+            </div>                    
+         </div>
+    </form>
+    <script type="text/javascript" defer="defer">
+        var _gaq = _gaq || [];_gaq.push(['_setAccount', 'UA-21178039-2']);_gaq.push(['_trackPageview']);
+        (function() {
+            var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+            ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+        })();	
+    </script>
+</body>
+</html>
