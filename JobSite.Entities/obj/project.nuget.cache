@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0D/Bkxeay38=",
+  "success": true,
+  "projectFilePath": "/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/JobSite.Entities/JobSite.Entities.csproj",
+  "expectedPackageFiles": [
+    "/tmp/tempfspartition/QnetTransformArtifacts/packages/system.configuration.configurationmanager/8.0.0/system.configuration.configurationmanager.8.0.0.nupkg.sha512",
+    "/tmp/tempfspartition/QnetTransformArtifacts/packages/system.diagnostics.eventlog/8.0.0/system.diagnostics.eventlog.8.0.0.nupkg.sha512",
+    "/tmp/tempfspartition/QnetTransformArtifacts/packages/system.security.cryptography.protecteddata/8.0.0/system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
